@@ -1,0 +1,8 @@
+
+CREATE TABLE PRODUCTS (
+    ID INT PRIMARY KEY,
+    ProductName VARCHAR(100) NOT NULL,
+    Price DECIMAL(18,2) NOT NULL CHECK (Price >= 0),
+    Description VARCHAR(1000) NULL
+);
+
